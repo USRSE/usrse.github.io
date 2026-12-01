@@ -45,7 +45,7 @@ US-RSE offers a variety of services to its individual and organizational members
 Examples include:
 
 - Our annual conference
-  - The first three USRSE conferences were resounding success with 250 - 286 participants. 
+  - The first four USRSE conferences were resounding success with 250 - 300 participants. 
   - [USRSE'27](https://us-rse.org/usrse27/) will take place in October 2027 in Ann Arbor, MI.
 - [Monthly community calls](/events/#community-call)
 - [A monthly newsletter](/newsletters/)
