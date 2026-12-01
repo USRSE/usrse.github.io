@@ -30,3 +30,6 @@ ieeexplore.ieee.org
 cambridge.org
 usatoday.com
 usnews.com
+
+# Zenodo record opens in a browser but repeatedly fails the PR link check.
+https://doi.org/10.5281/zenodo.10073233
