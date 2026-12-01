@@ -12,8 +12,8 @@ permalink: /events/
 <div class="row">
 
 <div class="col" style="margin-bottom: 20px;">
-<div class="card h-100" id="usrse26">
-  <a href="{{ site.baseurl }}/usrse26/" class="stretched-link">
+<div class="card h-100" id="usrse27">
+  <a href="{{ site.baseurl }}/usrse27/" class="stretched-link">
   </a>
   
   {% assign color = "#790c63" %}
@@ -21,19 +21,19 @@ permalink: /events/
   <div class="card-header" style="background-color: {{ color }};">
       <div class="col-sm-8">
         <h5 style="margin: 0px -15px; color: rgb(255, 255, 255)">
-          USRSE'26: Advancing Science in the Age of AI
+          USRSE'27: From Code to Impact
         </h5>
       </div>
       <div class="col-xs-4 float-right">
         <h6 style="text-align: right; color: rgb(168, 168, 168)">
-          October 19-21, 2026
+          October 25-27, 2027
         </h6>
       </div>
   </div>
   <div class="card-body">
     <p class="card-text">
-      Join several hundred of your RSE colleagues and RSE allies at our 4th annual conference to be held at the San Jose Marriott in San Jose, CA.<br><br>
-        <a href="{{ site.baseurl }}/usrse26/">Learn more about the conference</a>.
+      Join several hundred of your RSE colleagues and RSE allies at our 5th annual conference to be held in Ann Arbor, MI.<br><br>
+        <a href="{{ site.baseurl }}/usrse27/">Learn more about the conference</a>.
     </p>
 
   </div>
