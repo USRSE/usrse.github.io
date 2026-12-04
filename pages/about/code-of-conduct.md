@@ -40,9 +40,9 @@ $(document).ready(function(){
 <p>
     The current Code of Conduct Committee consists of:
     <ul>
-        <li> Ludovico Bianchi</li>
         <li> Suzanne Prentice</li>
         <li> J.C. Subida</li>
+        <li> Hannah Cohoon</li>
     </ul>
     You may reach any of them on the US-RSE slack individually or email <a href="mailto:coc@us-rse.org">coc@us-rse.org</a> in order to contact them.
 </p>
