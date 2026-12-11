@@ -34,7 +34,9 @@ visit the [`#wg-ux`](https://usrse.slack.com/messages/wg-ux) channel on
 the US-RSE slack or contact the co-chairs at
 <a href="mailto:wg-ux@us-rse.org">wg-ux@us-rse.org</a>.
 
-**Co-Chairs**: Hannah Cohoon, Mary Goldman
+**Co-Chairs**: Mary Goldman, Kate Arneson.
+
+**Former Co-Chairs**: Hannah Cohoon (2023-2026), Drew Paine (2023-2025).
 
 # Work Products
 
