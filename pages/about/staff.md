@@ -26,6 +26,34 @@ set_last_modified: true
     </div>
 </div>
 
+### Message from the Executive Director December 2026
+
+Dear US-RSE Members and Allies,
+
+Looking back on 2026, I am proud of what we accomplished together and grateful to be part of this community. It is striking to see how far US-RSE has come in just a few years, from a small grassroots effort to an established organization with more than 4,400 individual members across institutions, disciplines, and career stages. Even with that growth, we have held on to the openness and mutual support that have defined US-RSE from the start.
+
+In a year of considerable uncertainty across the US research landscape, having a strong community has mattered more than ever. US-RSE gives us a place to swap technical ideas, work through career challenges, support one another, and push for research software engineering to be properly recognized as an essential part of research.
+
+USRSE’26 in San Jose was a clear example of what this community does best. Over three days, more than 250 participants gathered around the theme Advancing Science in the Age of AI, with a keynote from Fernando Pérez, 95 program items across 51 sessions, and 58 posters. Beyond the talks and panels, it is the conversations, new connections, and sense of belonging that make the annual conference special. Looking ahead, the community already has its next milestone on the calendar with USRSE’27 in Ann Arbor. Just as important is everything happening year-round: our working groups, community calls, educational initiatives, outreach, and international collaborations.
+
+The continued development of our Organizational Membership Program is another important step toward long-term sustainability. Since its launch, 32 organizations have joined, showing real institutional commitment to research software engineering. I am grateful for their partnership. Our sincere thanks also go to our funding partners, particularly the Alfred P. Sloan Foundation and Schmidt Sciences, whose support has made so much of this progress possible.
+
+Another major focus this year has been strengthening our organizational foundations. The Steering Committee and I have spent significant time developing contingency plans and moving toward a governance framework based on bylaws. Those steps help ensure US-RSE stays stable, transparent, and resilient as it matures, without losing its community-driven character.
+
+A sincere thank you to our Steering Committee, everyone who supports our organizational activities and communications, and the many volunteers who give their time and energy to US-RSE. Much of what keeps a community running happens behind the scenes and should never be taken for granted. I am personally grateful for the dedication, trust, and support that make my work as Executive Director possible.
+
+When I introduced myself as the inaugural Executive Director in October 2023, I wrote that US-RSE felt like home. More than three years later, that is still true. It is inspiring to see so many people committed to improving research through software and to building an environment where everyone who develops, maintains, supports, and advances research software can thrive.
+
+There is much to celebrate as US-RSE continues to strengthen its place in the national and international research landscape. Thank you to everyone who contributed to making US-RSE such a vibrant community in 2026.
+
+I hope the coming weeks give you time to rest, recharge, and spend time with the people who matter most to you.
+
+Wishing you a joyful holiday season and a happy, healthy New Year!
+
+Warm regards,
+Sandra Gesing
+Executive Director, US-RSE
+
 ### Message from the Executive Director December 2025
 
 Dear US-RSE Members and Allies,
